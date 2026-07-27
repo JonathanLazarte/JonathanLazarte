@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Jonathan Lazarte 👋
 
-<!--
-**JonathanLazarte/JonathanLazarte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Full-Stack Developer
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React
+- TypeScript
+- Node.js
+- MongoDB
+- Redux
+
+## Featured Project
+
+### Next League Client
+
+A large-scale web application inspired by the League of Legends desktop client.
+
+🔗 Repository:
+https://github.com/JonathanLazarte/next-league-client
+
+## Contact
+
+- LinkedIn:
+  https://linkedin.com/in/jonathan-lazarte-3a71622b3
+
+- Email:
+  lazartejonathan10@gmail.com
