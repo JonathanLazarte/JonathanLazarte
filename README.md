@@ -1,4 +1,4 @@
-# Hi, I'm Jonathan Lazarte 👋
+# Hi, I'm Jonathan Lazarte
 
 Junior Full-Stack Developer
 
