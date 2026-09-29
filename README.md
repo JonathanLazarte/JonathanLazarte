@@ -1,7 +1,7 @@
 # Hi, I'm Jonathan Lazarte 👋
 
 **Full-Stack Developer | Next.js • TypeScript • Node.js • Real-time Systems**
-Hurlingham, Buenos Aires, Argentina — Open to remote | Full-time
+Hurlingham, Buenos Aires, Argentina
 
 ---
 
